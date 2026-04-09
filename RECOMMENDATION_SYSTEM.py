@@ -43,7 +43,6 @@ def recommend(movie_name):
     for i in sorted_scores:
         index = i[0]
 
-        # skip same movie
         if df.iloc[index].title_lower == movie_name:
             continue
 
